@@ -2,7 +2,7 @@
 
 简体中文 | [English](README.md)
 
-将抖音收藏转化为下载任务流——[Vault Flow](https://github.com/TanMusong/vault-flow) 的抖音数据源 Provider。
+将抖音收藏转化为下载任务流——[Vault Flow](https://github.com/vault-flow/app) 的抖音数据源 Provider。
 
 ## 这是什么
 
@@ -13,7 +13,7 @@
 ## 安装
 
 - **Web UI（推荐）**：Vault Flow「数据源」页面找到「抖音收藏下载」，点击安装/更新。
-- **手动**：从 [Releases](https://github.com/TanMusong/vault-flow-provider-douyin-favorite/releases) 下载 `provider.zip`，在数据源页面导入。
+- **手动**：从 [Releases](https://github.com/vault-flow/provider-douyin-favorite/releases) 下载 `provider.zip`，在数据源页面导入。
 
 ## 登录与配置
 
@@ -33,7 +33,7 @@ npm run build
 ```
 
 实现 `@vault-flow/provider-api` 的 `VaultProvider` 接口；API 参考见
-[vault-flow-provider-api](https://github.com/TanMusong/vault-flow-provider-api)。
+[vault-flow/provider-api](https://github.com/vault-flow/provider-api)。
 
 ## 许可证
 

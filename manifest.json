@@ -17,7 +17,7 @@
   },
   "icon": "assets/icon.webp",
   "cookieDomains": [".douyin.com"],
-  "version": "https://github.com/TanMusong/vault-flow-provider-douyin-favorite/releases/latest/download/version.json",
+  "version": "https://github.com/vault-flow/provider-douyin-favorite/releases/latest/download/version.json",
   "config": [
     {
       "key": "taskName",

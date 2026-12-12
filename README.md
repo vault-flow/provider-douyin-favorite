@@ -2,7 +2,7 @@
 
 [简体中文](README_ZH.md) | English
 
-Convert Douyin favorites into a download task flow — the Douyin data-source provider for [Vault Flow](https://github.com/TanMusong/vault-flow).
+Convert Douyin favorites into a download task flow — the Douyin data-source provider for [Vault Flow](https://github.com/vault-flow/app).
 
 ## What is this
 
@@ -13,7 +13,7 @@ The core handles transfer, concurrency, retries, download records and preview; t
 ## Install
 
 - **Web UI (recommended)**: open the Vault Flow "Providers" page and install/update "Douyin Favorites Download".
-- **Manual**: download `provider.zip` from [Releases](https://github.com/TanMusong/vault-flow-provider-douyin-favorite/releases) and import it on the Providers page.
+- **Manual**: download `provider.zip` from [Releases](https://github.com/vault-flow/provider-douyin-favorite/releases) and import it on the Providers page.
 
 ## Login & configuration
 
@@ -33,7 +33,7 @@ npm run build
 ```
 
 Implements the `VaultProvider` interface from `@vault-flow/provider-api`;
-see [vault-flow-provider-api](https://github.com/TanMusong/vault-flow-provider-api) for the API reference.
+see [vault-flow/provider-api](https://github.com/vault-flow/provider-api) for the API reference.
 
 ## License
 
